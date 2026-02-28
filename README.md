@@ -1,1 +1,0 @@
-# declarar-un-vector
